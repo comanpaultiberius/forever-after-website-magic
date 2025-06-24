@@ -13,6 +13,7 @@ const Index = () => {
   const [isLoginOpen, setIsLoginOpen] = useState(false);
   const [isLoggedIn, setIsLoggedIn] = useState(false);
   const [showFullGallery, setShowFullGallery] = useState(false);
+  const guid = "testGuid"; 
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-rose-50 to-cream-50">
